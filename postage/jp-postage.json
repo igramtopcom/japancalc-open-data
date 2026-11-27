@@ -1,0 +1,332 @@
+{
+  "meta": {
+    "title": "Japan Post domestic letter postage (第一種郵便物) and related flat-rate products",
+    "currency": "JPY",
+    "weightsIn": "grams",
+    "sizesIn": "mm unless stated",
+    "sources": {
+      "letterRates": "https://www.post.japanpost.jp/fee/index.html",
+      "options": "https://www.post.japanpost.jp/send/fee/kokunai/option.html",
+      "clickPost": "https://www.post.japanpost.jp/service/clickpost/index.html",
+      "sizeRules": "https://www.post.japanpost.jp/service/send/domestic/mail/letter/",
+      "envelopeSizes": "https://www.post.japanpost.jp/service/standard/jis_envelope.html"
+    },
+    "checked": {
+      "letterRates": "2026-08",
+      "options": "2026-11-18",
+      "clickPost": "2026-10",
+      "sizeRules": "2026-11-27",
+      "envelopeSizes": "2026-11-27"
+    },
+    "generatedBy": "https://japancalc.com/tax-finance/postage-calculator/",
+    "generatedAt": "2026-11-27"
+  },
+  "sizeRules": {
+    "teikei": {
+      "nameJP": "定形郵便物",
+      "lengthMm": [
+        140,
+        235
+      ],
+      "widthMm": [
+        90,
+        120
+      ],
+      "maxThicknessMm": 10,
+      "maxWeightG": 50
+    },
+    "teikeigaiKikakunai": {
+      "nameJP": "定形外郵便物（規格内）",
+      "maxLongSideMm": 340,
+      "maxShortSideMm": 250,
+      "maxThicknessMm": 30,
+      "maxWeightG": 1000
+    },
+    "teikeigaiKikakugai": {
+      "nameJP": "定形外郵便物（規格外）",
+      "maxLongSideMm": 600,
+      "maxSumOfSidesMm": 900,
+      "maxWeightG": 4000
+    }
+  },
+  "rates": {
+    "teikei": [
+      {
+        "maxWeightG": 25,
+        "price": 110
+      },
+      {
+        "maxWeightG": 50,
+        "price": 110
+      }
+    ],
+    "teikeigaiKikakunai": [
+      {
+        "maxWeightG": 50,
+        "price": 140
+      },
+      {
+        "maxWeightG": 100,
+        "price": 180
+      },
+      {
+        "maxWeightG": 150,
+        "price": 270
+      },
+      {
+        "maxWeightG": 250,
+        "price": 320
+      },
+      {
+        "maxWeightG": 500,
+        "price": 510
+      },
+      {
+        "maxWeightG": 1000,
+        "price": 750
+      }
+    ],
+    "teikeigaiKikakugai": [
+      {
+        "maxWeightG": 50,
+        "price": 260
+      },
+      {
+        "maxWeightG": 100,
+        "price": 290
+      },
+      {
+        "maxWeightG": 150,
+        "price": 390
+      },
+      {
+        "maxWeightG": 250,
+        "price": 450
+      },
+      {
+        "maxWeightG": 500,
+        "price": 660
+      },
+      {
+        "maxWeightG": 1000,
+        "price": 920
+      },
+      {
+        "maxWeightG": 2000,
+        "price": 1350
+      },
+      {
+        "maxWeightG": 4000,
+        "price": 1750
+      }
+    ]
+  },
+  "sokutatsuSurcharge": [
+    {
+      "maxWeightG": 250,
+      "surcharge": 300
+    },
+    {
+      "maxWeightG": 1000,
+      "surcharge": 400
+    },
+    {
+      "maxWeightG": 4000,
+      "surcharge": 690
+    }
+  ],
+  "options": [
+    {
+      "id": "tokutei_kiroku",
+      "nameJP": "特定記録",
+      "nameEN": "Tokutei Kiroku (tracked, mailbox delivery)",
+      "fee": 210,
+      "noteJP": "引受と配達（郵便受けへの投函）を記録。損害の賠償はありません",
+      "noteEN": "Records posting and delivery to the mailbox. No compensation"
+    },
+    {
+      "id": "kani_kakitome",
+      "nameJP": "簡易書留",
+      "nameEN": "Kani Kakitome (simple registered)",
+      "fee": 350,
+      "noteJP": "手渡しで配達、損害要償額5万円まで",
+      "noteEN": "Hand delivery; compensation up to ¥50,000"
+    },
+    {
+      "id": "ippan_kakitome",
+      "nameJP": "一般書留",
+      "nameEN": "Ippan Kakitome (registered)",
+      "fee": 480,
+      "noteJP": "手渡しで配達、損害要償額10万円まで（5万円ごとに+23円で最大500万円）",
+      "noteEN": "Hand delivery; compensation up to ¥100,000 (+¥23 per extra ¥50,000, max ¥5M)"
+    }
+  ],
+  "flatRateProducts": [
+    {
+      "id": "letterpack_light",
+      "nameJP": "レターパックライト",
+      "nameEN": "Letterpack Light",
+      "price": 430,
+      "maxWeightG": 4000,
+      "sizeJP": "A4サイズ",
+      "sizeEN": "A4 size"
+    },
+    {
+      "id": "letterpack_plus",
+      "nameJP": "レターパックプラス",
+      "nameEN": "Letterpack Plus",
+      "price": 600,
+      "maxWeightG": 4000,
+      "sizeJP": "A4サイズ",
+      "sizeEN": "A4 size"
+    },
+    {
+      "id": "smart_letter",
+      "nameJP": "スマートレター",
+      "nameEN": "Smart Letter",
+      "price": 210,
+      "maxWeightG": 1000,
+      "sizeJP": "A5サイズ・厚さ2cm以内",
+      "sizeEN": "A5 size, up to 2cm thick"
+    },
+    {
+      "id": "click_post",
+      "nameJP": "クリックポスト",
+      "nameEN": "Click Post",
+      "price": 240,
+      "maxWeightG": 2000,
+      "sizeJP": "3辺合計60cm以内・長辺34cm以内",
+      "sizeEN": "up to 60cm total, longest side 34cm",
+      "effectiveFrom": "2026-10-01"
+    }
+  ],
+  "envelopes": [
+    {
+      "nameJP": "長形2号",
+      "nameEN": "Naga-gata 2",
+      "widthMm": 119,
+      "lengthMm": 277,
+      "mailClassBySize": "nai"
+    },
+    {
+      "nameJP": "長形3号",
+      "nameEN": "Naga-gata 3",
+      "widthMm": 120,
+      "lengthMm": 235,
+      "mailClassBySize": "teikei"
+    },
+    {
+      "nameJP": "長形4号",
+      "nameEN": "Naga-gata 4",
+      "widthMm": 90,
+      "lengthMm": 205,
+      "mailClassBySize": "teikei"
+    },
+    {
+      "nameJP": "長形6号",
+      "nameEN": "Naga-gata 6",
+      "widthMm": 110,
+      "lengthMm": 220,
+      "mailClassBySize": "teikei"
+    },
+    {
+      "nameJP": "長形40号",
+      "nameEN": "Naga-gata 40",
+      "widthMm": 90,
+      "lengthMm": 225,
+      "mailClassBySize": "teikei"
+    },
+    {
+      "nameJP": "角形0号",
+      "nameEN": "Kaku-gata 0",
+      "widthMm": 287,
+      "lengthMm": 382,
+      "mailClassBySize": "gai"
+    },
+    {
+      "nameJP": "角形2号",
+      "nameEN": "Kaku-gata 2",
+      "widthMm": 240,
+      "lengthMm": 332,
+      "mailClassBySize": "nai"
+    },
+    {
+      "nameJP": "角形3号",
+      "nameEN": "Kaku-gata 3",
+      "widthMm": 216,
+      "lengthMm": 277,
+      "mailClassBySize": "nai"
+    },
+    {
+      "nameJP": "角形4号",
+      "nameEN": "Kaku-gata 4",
+      "widthMm": 197,
+      "lengthMm": 267,
+      "mailClassBySize": "nai"
+    },
+    {
+      "nameJP": "角形5号",
+      "nameEN": "Kaku-gata 5",
+      "widthMm": 190,
+      "lengthMm": 240,
+      "mailClassBySize": "nai"
+    },
+    {
+      "nameJP": "角形6号",
+      "nameEN": "Kaku-gata 6",
+      "widthMm": 162,
+      "lengthMm": 229,
+      "mailClassBySize": "nai"
+    },
+    {
+      "nameJP": "角形7号",
+      "nameEN": "Kaku-gata 7",
+      "widthMm": 142,
+      "lengthMm": 205,
+      "mailClassBySize": "nai"
+    },
+    {
+      "nameJP": "角形8号",
+      "nameEN": "Kaku-gata 8",
+      "widthMm": 119,
+      "lengthMm": 197,
+      "mailClassBySize": "teikei"
+    },
+    {
+      "nameJP": "角形20号",
+      "nameEN": "Kaku-gata 20",
+      "widthMm": 229,
+      "lengthMm": 324,
+      "mailClassBySize": "nai"
+    },
+    {
+      "nameJP": "洋形1号",
+      "nameEN": "Yō-gata 1",
+      "widthMm": 120,
+      "lengthMm": 176,
+      "mailClassBySize": "teikei"
+    },
+    {
+      "nameJP": "洋形2号",
+      "nameEN": "Yō-gata 2",
+      "widthMm": 114,
+      "lengthMm": 162,
+      "mailClassBySize": "teikei"
+    },
+    {
+      "nameJP": "洋形4号",
+      "nameEN": "Yō-gata 4",
+      "widthMm": 105,
+      "lengthMm": 235,
+      "mailClassBySize": "teikei"
+    },
+    {
+      "nameJP": "洋形6号",
+      "nameEN": "Yō-gata 6",
+      "widthMm": 98,
+      "lengthMm": 190,
+      "mailClassBySize": "teikei"
+    }
+  ],
+  "envelopeNote": "mailClassBySize uses outer dimensions only; a standard-size (teikei) envelope over 50g or 10mm thick is charged as non-standard."
+}
